@@ -1,0 +1,501 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado e Distribuidora Felicidade da Vizinhança Vonschau Pereira Goulart</title>
+    <!-- Tailwind CSS para Estilização Rápida e Moderna -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-green': '#166534', // Verde escuro elegante
+                        'brand-green-light': '#22c55e', // Verde claro amigável
+                        'brand-orange': '#f97316', // Laranja para botões e destaque
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .hero-pattern {
+            background-color: #f0fdf4;
+            background-image: radial-gradient(#22c55e 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        /* Efeito de fade-in suave ao rolar */
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Navegação -->
+    <nav class="bg-brand-green text-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <i data-lucide="shopping-basket" class="h-8 w-8 mr-3 text-brand-orange"></i>
+                    <a href="#" class="font-bold text-lg md:text-xl leading-tight">
+                        <span class="block text-brand-orange">Felicidade da Vizinhança</span>
+                        <span class="text-sm md:text-base font-normal text-green-100">Vonschau Pereira Goulart</span>
+                    </a>
+                </div>
+                
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="hover:text-brand-orange transition-colors">Início</a>
+                    <a href="#sobre" class="hover:text-brand-orange transition-colors">Sobre Nós</a>
+                    <a href="#produtos" class="hover:text-brand-orange transition-colors">Produtos</a>
+                    <a href="#contato" class="hover:text-brand-orange transition-colors">Contato</a>
+                    <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" class="bg-brand-orange hover:bg-orange-600 text-white px-5 py-2 rounded-full font-semibold transition-transform transform hover:scale-105 flex items-center shadow-md">
+                        <i data-lucide="message-circle" class="w-5 h-5 mr-2"></i> Pedir Agora
+                    </a>
+                </div>
+
+                <!-- Botão Menu Mobile -->
+                <div class="flex md:hidden items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-brand-orange focus:outline-none">
+                        <i data-lucide="menu" class="h-8 w-8"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-green-800 border-t border-green-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#inicio" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-green-700 hover:text-brand-orange">Início</a>
+                <a href="#sobre" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-green-700 hover:text-brand-orange">Sobre Nós</a>
+                <a href="#produtos" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-green-700 hover:text-brand-orange">Produtos</a>
+                <a href="#contato" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-green-700 hover:text-brand-orange">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Hero (Início) -->
+    <section id="inicio" class="hero-pattern pt-28 pb-16 md:pt-36 md:pb-24 flex-grow flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in">
+            <h1 class="text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl mb-6">
+                <span class="block">O melhor para a sua casa,</span>
+                <span class="block text-brand-green">na porta da sua casa.</span>
+            </h1>
+            <p class="mt-3 max-w-md mx-auto text-base text-gray-600 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl mb-8">
+                Mercado e Distribuidora <strong>Felicidade da Vizinhança Vonschau Pereira Goulart</strong>. Atacado e varejo com qualidade, preço justo e o atendimento amigável que você merece.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="#produtos" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-brand-green bg-green-100 hover:bg-green-200 transition-colors md:py-4 md:text-lg md:px-10">
+                    Ver Produtos
+                </a>
+                <a href="https://api.whatsapp.com/send?phone=5547997532575" target="_blank" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-orange hover:bg-orange-600 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 md:py-4 md:text-lg md:px-10">
+                    Fazer Pedido <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center mb-12">
+                <h2 class="text-base text-brand-orange font-semibold tracking-wide uppercase">Nossa História</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Muito mais que um mercado
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-inner">
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        A <strong>Distribuidora Vonschau Pereira Goulart</strong> nasceu com um propósito simples: levar praticidade e economia tanto para famílias quanto para pequenos comércios da nossa região.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Nosso nome, <em>Felicidade da Vizinhança</em>, reflete exatamente o que buscamos entregar todos os dias: um sorriso no rosto de cada cliente através de produtos frescos, bebidas geladas e mantimentos de primeira linha.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-green-50 p-6 rounded-xl text-center shadow-sm border border-green-100">
+                        <i data-lucide="truck" class="w-10 h-10 mx-auto text-brand-green mb-3"></i>
+                        <h3 class="font-bold text-gray-900">Distribuidora</h3>
+                        <p class="text-sm text-gray-500 mt-1">Vendas no atacado para seu negócio.</p>
+                    </div>
+                    <div class="bg-orange-50 p-6 rounded-xl text-center shadow-sm border border-orange-100">
+                        <i data-lucide="store" class="w-10 h-10 mx-auto text-brand-orange mb-3"></i>
+                        <h3 class="font-bold text-gray-900">Mercado Local</h3>
+                        <p class="text-sm text-gray-500 mt-1">As melhores marcas para o seu dia a dia.</p>
+                    </div>
+                    <div class="bg-blue-50 p-6 rounded-xl text-center shadow-sm border border-blue-100">
+                        <i data-lucide="credit-card" class="w-10 h-10 mx-auto text-blue-600 mb-3"></i>
+                        <h3 class="font-bold text-gray-900">Pagamento Fácil</h3>
+                        <p class="text-sm text-gray-500 mt-1">Aceitamos todos os cartões e PIX.</p>
+                    </div>
+                    <div class="bg-yellow-50 p-6 rounded-xl text-center shadow-sm border border-yellow-100">
+                        <i data-lucide="clock" class="w-10 h-10 mx-auto text-yellow-600 mb-3"></i>
+                        <h3 class="font-bold text-gray-900">Atendimento</h3>
+                        <p class="text-sm text-gray-500 mt-1">Sempre prontos para te servir bem.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Produtos e Ofertas -->
+    <section id="produtos" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900">O que você encontra aqui?</h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">Trabalhamos com uma grande variedade de categorias para atender todas as suas necessidades.</p>
+            </div>
+
+            <!-- Categorias -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i data-lucide="beer" class="w-20 h-20 text-blue-500"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-gray-900">Bebidas</h3>
+                        <p class="text-gray-600 text-sm">Cervejas, refrigerantes, sucos, águas e destilados. No atacado e varejo, sempre geladas!</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 bg-orange-100 flex items-center justify-center">
+                        <i data-lucide="shopping-bag" class="w-20 h-20 text-orange-500"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-gray-900">Mercearia</h3>
+                        <p class="text-gray-600 text-sm">Arroz, feijão, massas, óleos, temperos e todos os itens essenciais para sua despensa.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 bg-green-100 flex items-center justify-center">
+                        <i data-lucide="apple" class="w-20 h-20 text-green-500"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-gray-900">Hortifruti & Frios</h3>
+                        <p class="text-gray-600 text-sm">Frutas selecionadas, verduras frescas, além de queijos, presuntos e laticínios variados.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 bg-purple-100 flex items-center justify-center">
+                        <i data-lucide="sparkles" class="w-20 h-20 text-purple-500"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-gray-900">Limpeza & Higiene</h3>
+                        <p class="text-gray-600 text-sm">Produtos de limpeza geral para sua casa ou comércio, além de itens de higiene pessoal.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produtos com Valores (Destaques) -->
+            <div class="text-center mb-10 border-t border-gray-200 pt-16">
+                <h3 class="text-3xl font-extrabold text-gray-900">Ofertas em Destaque</h3>
+                <p class="text-gray-500 mt-2">Confira os nossos melhores preços da semana</p>
+                <div class="w-24 h-1 bg-brand-orange mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Produto 1 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex flex-col">
+                    <div class="h-40 bg-gray-50 flex items-center justify-center relative border-b border-gray-100">
+                        <span class="absolute top-3 right-3 bg-brand-orange text-white text-xs font-bold px-2 py-1 rounded-full shadow-sm">Oferta</span>
+                        <i data-lucide="beer" class="w-16 h-16 text-green-600"></i>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-brand-green font-semibold uppercase tracking-wider mb-1">Bebidas</p>
+                            <h4 class="font-bold text-gray-800 mb-2 leading-tight">Cerveja Heineken Long Neck 330ml</h4>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-2xl font-black text-gray-900">R$ 6,50</p>
+                            <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Gostaria%20de%20pedir:%20Cerveja%20Heineken%20Long%20Neck%20330ml" target="_blank" class="mt-4 w-full flex justify-center items-center bg-green-50 text-brand-green border border-brand-green hover:bg-brand-green hover:text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+                                <i data-lucide="shopping-cart" class="w-4 h-4 mr-2"></i> Pedir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex flex-col">
+                    <div class="h-40 bg-gray-50 flex items-center justify-center relative border-b border-gray-100">
+                        <i data-lucide="package" class="w-16 h-16 text-orange-600"></i>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-brand-green font-semibold uppercase tracking-wider mb-1">Mercearia</p>
+                            <h4 class="font-bold text-gray-800 mb-2 leading-tight">Arroz Branco Tipo 1 (5kg)</h4>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-2xl font-black text-gray-900">R$ 24,90</p>
+                            <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Gostaria%20de%20pedir:%20Arroz%20Branco%20Tipo%201%205kg" target="_blank" class="mt-4 w-full flex justify-center items-center bg-green-50 text-brand-green border border-brand-green hover:bg-brand-green hover:text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+                                <i data-lucide="shopping-cart" class="w-4 h-4 mr-2"></i> Pedir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex flex-col">
+                    <div class="h-40 bg-gray-50 flex items-center justify-center relative border-b border-gray-100">
+                        <i data-lucide="droplet" class="w-16 h-16 text-yellow-500"></i>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-brand-green font-semibold uppercase tracking-wider mb-1">Mercearia</p>
+                            <h4 class="font-bold text-gray-800 mb-2 leading-tight">Óleo de Soja Refinado (900ml)</h4>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-2xl font-black text-gray-900">R$ 5,89</p>
+                            <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Gostaria%20de%20pedir:%20%C3%93leo%20de%20Soja%20900ml" target="_blank" class="mt-4 w-full flex justify-center items-center bg-green-50 text-brand-green border border-brand-green hover:bg-brand-green hover:text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+                                <i data-lucide="shopping-cart" class="w-4 h-4 mr-2"></i> Pedir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex flex-col">
+                    <div class="h-40 bg-gray-50 flex items-center justify-center relative border-b border-gray-100">
+                        <i data-lucide="glass-water" class="w-16 h-16 text-red-600"></i>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-brand-green font-semibold uppercase tracking-wider mb-1">Bebidas</p>
+                            <h4 class="font-bold text-gray-800 mb-2 leading-tight">Refrigerante Cola (2 Litros)</h4>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-2xl font-black text-gray-900">R$ 9,99</p>
+                            <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Gostaria%20de%20pedir:%20Refrigerante%20Cola%202L" target="_blank" class="mt-4 w-full flex justify-center items-center bg-green-50 text-brand-green border border-brand-green hover:bg-brand-green hover:text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+                                <i data-lucide="shopping-cart" class="w-4 h-4 mr-2"></i> Pedir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 5 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex flex-col">
+                    <div class="h-40 bg-gray-50 flex items-center justify-center relative border-b border-gray-100">
+                        <span class="absolute top-3 right-3 bg-brand-orange text-white text-xs font-bold px-2 py-1 rounded-full shadow-sm">Oferta</span>
+                        <i data-lucide="shopping-bag" class="w-16 h-16 text-yellow-700"></i>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-brand-green font-semibold uppercase tracking-wider mb-1">Mercearia</p>
+                            <h4 class="font-bold text-gray-800 mb-2 leading-tight">Feijão Carioca (1kg)</h4>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-2xl font-black text-gray-900">R$ 7,49</p>
+                            <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Gostaria%20de%20pedir:%20Feij%C3%A3o%20Carioca%201kg" target="_blank" class="mt-4 w-full flex justify-center items-center bg-green-50 text-brand-green border border-brand-green hover:bg-brand-green hover:text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+                                <i data-lucide="shopping-cart" class="w-4 h-4 mr-2"></i> Pedir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 6 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex flex-col">
+                    <div class="h-40 bg-gray-50 flex items-center justify-center relative border-b border-gray-100">
+                        <i data-lucide="box" class="w-16 h-16 text-blue-500"></i>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-brand-green font-semibold uppercase tracking-wider mb-1">Mercearia / Frios</p>
+                            <h4 class="font-bold text-gray-800 mb-2 leading-tight">Leite Integral (1 Litro)</h4>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-2xl font-black text-gray-900">R$ 4,79</p>
+                            <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Gostaria%20de%20pedir:%20Leite%20Integral%201L" target="_blank" class="mt-4 w-full flex justify-center items-center bg-green-50 text-brand-green border border-brand-green hover:bg-brand-green hover:text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+                                <i data-lucide="shopping-cart" class="w-4 h-4 mr-2"></i> Pedir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 7 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex flex-col">
+                    <div class="h-40 bg-gray-50 flex items-center justify-center relative border-b border-gray-100">
+                        <i data-lucide="sparkles" class="w-16 h-16 text-blue-600"></i>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-brand-green font-semibold uppercase tracking-wider mb-1">Limpeza</p>
+                            <h4 class="font-bold text-gray-800 mb-2 leading-tight">Sabão em Pó Multiuso (1,6kg)</h4>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-2xl font-black text-gray-900">R$ 21,90</p>
+                            <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Gostaria%20de%20pedir:%20Sab%C3%A3o%20em%20P%C3%B3%201,6kg" target="_blank" class="mt-4 w-full flex justify-center items-center bg-green-50 text-brand-green border border-brand-green hover:bg-brand-green hover:text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+                                <i data-lucide="shopping-cart" class="w-4 h-4 mr-2"></i> Pedir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 8 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex flex-col">
+                    <div class="h-40 bg-gray-50 flex items-center justify-center relative border-b border-gray-100">
+                        <i data-lucide="archive" class="w-16 h-16 text-gray-400"></i>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-brand-green font-semibold uppercase tracking-wider mb-1">Higiene</p>
+                            <h4 class="font-bold text-gray-800 mb-2 leading-tight">Papel Higiênico Folha Dupla (12 Rolos)</h4>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-2xl font-black text-gray-900">R$ 18,90</p>
+                            <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Gostaria%20de%20pedir:%20Papel%20Higi%C3%AAnico%2012%20Rolos" target="_blank" class="mt-4 w-full flex justify-center items-center bg-green-50 text-brand-green border border-brand-green hover:bg-brand-green hover:text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+                                <i data-lucide="shopping-cart" class="w-4 h-4 mr-2"></i> Pedir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="https://api.whatsapp.com/send?phone=5547997532575" target="_blank" class="inline-flex items-center text-brand-green font-semibold hover:text-green-800 text-lg">
+                    Consulte nosso catálogo completo pelo WhatsApp <i data-lucide="chevron-right" class="ml-1 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="py-16 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-green rounded-3xl shadow-2xl overflow-hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <div class="p-10 md:p-16 text-white flex flex-col justify-center">
+                        <h2 class="text-3xl font-extrabold mb-4">Entre em Contato</h2>
+                        <p class="text-green-100 mb-8 text-lg">Faça seu pedido para entrega, solicite um orçamento para o seu comércio ou tire suas dúvidas. Estamos prontos para atender você!</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <div class="bg-green-700 p-3 rounded-full mr-4">
+                                    <i data-lucide="phone" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-green-200">WhatsApp / Telefone</p>
+                                    <a href="https://api.whatsapp.com/send?phone=5547997532575" target="_blank" class="text-xl font-bold hover:text-brand-orange transition-colors">(47) 99753-2575</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="bg-green-700 p-3 rounded-full mr-4">
+                                    <i data-lucide="mail" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-green-200">E-mail</p>
+                                    <a href="mailto:Vonschauhoulartdistribuidora@gmail.com" class="text-lg font-bold hover:text-brand-orange transition-colors break-all">Vonschauhoulartdistribuidora@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-10 md:p-16 flex flex-col justify-center border-l border-gray-200">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Envie uma mensagem rápida</h3>
+                        <form action="#" method="POST" onsubmit="event.preventDefault(); window.open('https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Meu%20nome%20%C3%A9%20' + document.getElementById('name').value + '.%20' + document.getElementById('message').value, '_blank');">
+                            <div class="mb-4">
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Seu Nome</label>
+                                <input type="text" id="name" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-brand-green focus:border-brand-green">
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Como podemos ajudar?</label>
+                                <textarea id="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-brand-green focus:border-brand-green"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-brand-orange hover:bg-orange-600 text-white font-bold py-3 px-4 rounded-md transition-colors shadow-md flex justify-center items-center">
+                                <i data-lucide="send" class="w-5 h-5 mr-2"></i> Enviar via WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-900 text-white pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i data-lucide="shopping-basket" class="h-6 w-6 mr-2 text-brand-orange"></i>
+                        <span class="font-bold text-lg text-brand-orange">Felicidade da Vizinhança</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Vonschau Pereira Goulart<br>Seu mercado e distribuidora de confiança. Qualidade e economia lado a lado.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4 border-b border-gray-700 pb-2">Links Rápidos</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#inicio" class="hover:text-white transition-colors">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition-colors">Sobre a Empresa</a></li>
+                        <li><a href="#produtos" class="hover:text-white transition-colors">Nossos Produtos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4 border-b border-gray-700 pb-2">Atendimento</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li class="flex items-center"><i data-lucide="phone" class="w-4 h-4 mr-2"></i> (47) 99753-2575</li>
+                        <li class="flex items-center break-all"><i data-lucide="mail" class="w-4 h-4 mr-2"></i> Vonschauhoulartdistribuidora@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+                <p>&copy; <span id="year"></span> Mercado e Distribuidora Felicidade da Vizinhança Vonschau Pereira Goulart. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=5547997532575&text=Ol%C3%A1!%20Estou%20no%20site%20e%20gostaria%20de%20atendimento." 
+       target="_blank" 
+       class="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:bg-[#128C7E] hover:scale-110 transition-all z-50 flex items-center justify-center animate-bounce"
+       title="Fale conosco no WhatsApp">
+        <i data-lucide="message-circle" class="w-8 h-8"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Inicializar ícones Lucide
+        lucide.createIcons();
+
+        // Atualizar ano atual no rodapé
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Script para menu mobile
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Fechar menu mobile ao clicar em um link
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
+```
